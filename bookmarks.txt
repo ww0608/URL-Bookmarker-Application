@@ -1,0 +1,4 @@
+Spotify;Songs and albums;Music;https://www.spotify.com
+Netflix;Movie and programmes;Video;https://www.netflix.com/
+Youtube Music;Playlist;Music;https://youtube.music.com
+Youtube;Video and channel ;Video;https://www.youtube.com
