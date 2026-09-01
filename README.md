@@ -1,6 +1,11 @@
 # URL-Bookmarker-Application
 A Java-based Graphical User Interface (GUI) application designed to help users efficiently organize, manage, and export their favorite web links.
 
+## Team Details
+- **Team Members**:
+  - Teh Feng Yue
+  - Teh Wen Wen
+
 # Key Features
 - Full CRUD Functionality: Add, search, edit, and delete bookmarks with ease.
 - Categorized Management: Organize bookmarks into categories like Music, Video, Social Media, Education, and Gaming.
